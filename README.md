@@ -54,7 +54,7 @@ Birden fazla Steam hesabını aynı anda yönetmek, oyun saati idle ve kart farm
 
 ### İndirme
 
-[**Releases sayfasından**](https://github.com/YOUR_USERNAME/steamrig/releases) en son sürümü indirebilirsiniz.
+[**Releases sayfasından**](https://github.com/SteamRig/SteamRig/releases) en son sürümü indirebilirsiniz.
 
 ### Kurulum
 
@@ -129,7 +129,7 @@ A desktop application for managing multiple Steam accounts simultaneously, autom
 
 ### Download
 
-Download the latest release from the [**Releases page**](https://github.com/YOUR_USERNAME/steamrig/releases).
+Download the latest release from the [**Releases page**](https://github.com/SteamRig/SteamRig/releases)).
 
 ### ⚠️ Disclaimer
 
