@@ -6,40 +6,61 @@
 
 ## 🇹🇷 Türkçe
 
-Steam hesaplarını yönetmek, oyun saati kasımı (idle) ve kart farm işlemlerini otomatikleştirmek için geliştirilmiş açık kaynaklı masaüstü uygulaması.
+Birden fazla Steam hesabını aynı anda yönetmek, oyun saati idle ve kart farm işlemlerini otomatikleştirmek için geliştirilmiş masaüstü uygulaması.
 
 ### Özellikler
 
-- 🎮 Birden fazla Steam hesabını aynı anda yönetme
-- ⏱️ Oyun saati idle (kasım) sistemi
+**Hesap Yönetimi**
+- 👤 Birden fazla Steam hesabını aynı anda yönetme
+- 🔐 QR kod ve kullanıcı adı/şifre ile giriş
+- 🔄 Otomatik yeniden bağlanma
+- 📋 Multi-hesap profil kaydetme ve yükleme
+- 🔒 Hesap verilerini şifreli saklama (AES-256-GCM)
+- 🗑️ Tek tıkla hesap kaldırma
+
+**Idle & Farm**
+- ⏱️ Oyun saati idle sistemi (32 oyuna kadar aynı anda)
 - 🃏 Akıllı kart farm algoritması (Bulk Mode / Solo Mode)
-- 📦 Envanter görüntüleme
-- 🔄 Hesaplar arası trade işlemi
-- 🔐 QR kod ile giriş desteği
-- 🎵 Discord Rich Presence entegrasyonu
-- 🔔 Steam Guard desteği
+- ⏰ Canlı idle süre sayacı
+- 🎯 Oyun başına saat hedefi belirleme
+- 📊 Kart fiyatı göstergesi (Steam Market fiyatları)
+- 💰 Tahmini kart geliri hesaplama
+
+**Kütüphane**
+- 📚 Tüm sahip olunan oyunları görüntüleme
+- 🔍 Oyun arama ve filtreleme (Oynandı / Kart Var / Hedefli)
+- ▶️ Hover ile hızlı idle başlatma
+- 🖱️ Sağ tıkla oyun menüsü
+
+**Trade & Market**
+- 🔄 Trade geçmişi görüntüleme
+- 📦 Hesaplar arası envanter transferi
+- 💰 Otomatik kart satışı (fiyat stratejisi seçimi)
+
+**Discord & Bildirimler**
+- 🎮 Discord Rich Presence entegrasyonu
+- 🔔 Masaüstü bildirimleri (idle başlangıç, bağlantı kesilme)
+
+**İstatistikler**
+- 📊 Gerçek zamanlı idle istatistikleri
+- 📈 Günlük/haftalık/aylık grafikler
+- 📋 Session geçmişi
+
+**Diğer**
+- 🎨 4 farklı tema (Navy, Slate, AMOLED, Purple)
+- ⚙️ Ayarlar kalıcı olarak kaydedilir
+- 🔄 Otomatik güncelleme sistemi
+- ⏰ Görev zamanlayıcı
+
+### İndirme
+
+[**Releases sayfasından**](https://github.com/YOUR_USERNAME/steamrig/releases) en son sürümü indirebilirsiniz.
 
 ### Kurulum
 
-**Gereksinimler:**
-- [Node.js](https://nodejs.org/) 18+
-- [Rust](https://www.rust-lang.org/) (Tauri için)
-
-```bash
-# Repoyu klonla
-git clone https://github.com/kullanici-adin/steamrig.git
-cd steamrig
-
-# Bağımlılıkları yükle
-npm install
-cd sidecar && npm install && cd ..
-
-# Geliştirme modunda çalıştır
-npm run dev
-
-# Derle
-npm run build
-```
+1. `SteamRig_x.x.x_x64-setup.exe` dosyasını indirin
+2. Çalıştırın ve kurulum adımlarını takip edin
+3. Uygulamayı açın ve Steam hesabınızla giriş yapın
 
 ### ⚠️ Sorumluluk Reddi
 
@@ -52,7 +73,7 @@ Bu yazılım **yalnızca eğitim ve kişisel araştırma amaçlı** geliştirilm
 
 ### Destek / Bağış
 
-Projeyi beğendiysen bağış yapabilirsin:
+Projeyi beğendiysen destek olabilirsin:
 
 ☕ [Ko-fi](https://ko-fi.com/) <!-- Kendi Ko-fi linkinle değiştir -->
 
@@ -60,32 +81,55 @@ Projeyi beğendiysen bağış yapabilirsin:
 
 ## 🇬🇧 English
 
-An open-source desktop application for managing Steam accounts, automating game hour idling, and card farming.
+A desktop application for managing multiple Steam accounts simultaneously, automating game hour idling and card farming.
 
 ### Features
 
-- 🎮 Manage multiple Steam accounts simultaneously
-- ⏱️ Game hour idle system
+**Account Management**
+- 👤 Manage multiple Steam accounts at the same time
+- 🔐 Login with QR code or username/password
+- 🔄 Automatic reconnection
+- 📋 Multi-account profile save & load
+- 🔒 Encrypted account data storage (AES-256-GCM)
+- 🗑️ One-click account removal
+
+**Idle & Farm**
+- ⏱️ Game hour idle system (up to 32 games simultaneously)
 - 🃏 Smart card farming algorithm (Bulk Mode / Solo Mode)
-- 📦 Inventory viewer
-- 🔄 Trade between accounts
-- 🔐 QR code login support
-- 🎵 Discord Rich Presence integration
-- 🔔 Steam Guard support
+- ⏰ Live idle time counter
+- 🎯 Per-game hour goal setting
+- 📊 Card price display (Steam Market prices)
+- 💰 Estimated card revenue calculation
 
-### Installation
+**Library**
+- 📚 View all owned games
+- 🔍 Search and filter games (Played / Has Cards / With Goals)
+- ▶️ Quick idle on hover
+- 🖱️ Right-click game menu
 
-**Requirements:**
-- [Node.js](https://nodejs.org/) 18+
-- [Rust](https://www.rust-lang.org/) (for Tauri)
+**Trade & Market**
+- 🔄 Trade history viewer
+- 📦 Inventory transfer between accounts
+- 💰 Automatic card selling (price strategy selection)
 
-```bash
-git clone https://github.com/your-username/steamrig.git
-cd steamrig
-npm install
-cd sidecar && npm install && cd ..
-npm run dev
-```
+**Discord & Notifications**
+- 🎮 Discord Rich Presence integration
+- 🔔 Desktop notifications (idle start, disconnect)
+
+**Statistics**
+- 📊 Real-time idle statistics
+- 📈 Daily/weekly/monthly charts
+- 📋 Session history
+
+**Other**
+- 🎨 4 themes (Navy, Slate, AMOLED, Purple)
+- ⚙️ Persistent settings
+- 🔄 Auto-update system
+- ⏰ Task scheduler
+
+### Download
+
+Download the latest release from the [**Releases page**](https://github.com/YOUR_USERNAME/steamrig/releases).
 
 ### ⚠️ Disclaimer
 
@@ -98,7 +142,7 @@ This software is developed **for educational and personal research purposes only
 
 ### Support / Donate
 
-If you find this project useful, consider buying me a coffee:
+If you find this project useful:
 
 ☕ [Ko-fi](https://ko-fi.com/) <!-- Replace with your Ko-fi link -->
 
@@ -106,10 +150,12 @@ If you find this project useful, consider buying me a coffee:
 
 ## Teknolojiler / Technologies
 
-- [Tauri](https://tauri.app/)
-- [steam-user](https://github.com/nicklvsa/node-steamuser)
-- [steamcommunity](https://github.com/nicklvsa/node-steamcommunity)
-- [discord-rpc](https://github.com/discordjs/discord-rpc)
+- [Tauri v2](https://tauri.app/) — Desktop framework
+- [steam-user](https://github.com/nicklvsa/node-steamuser) — Steam client
+- [steam-session](https://github.com/DoctorMcKay/node-steam-session) — Steam authentication
+- [steam-tradeoffer-manager](https://github.com/nicklvsa/node-steam-tradeoffer-manager) — Trade management
+- [steamcommunity](https://github.com/nicklvsa/node-steamcommunity) — Steam community API
+- [discord-rpc](https://github.com/discordjs/discord-rpc) — Discord integration
 
 ## Lisans / License
 
