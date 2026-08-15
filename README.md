@@ -71,13 +71,7 @@ Bu yazılım **yalnızca eğitim ve kişisel araştırma amaçlı** geliştirilm
 - Kullanım tamamen **kullanıcının kendi sorumluluğundadır**.
 - Bu yazılım Valve Corporation ile hiçbir şekilde bağlantılı veya onaylı değildir.
 
-### Destek / Bağış
-
-Projeyi beğendiysen destek olabilirsin:
-
-☕ [Ko-fi](https://ko-fi.com/) <!-- Kendi Ko-fi linkinle değiştir -->
-
----
+--
 
 ## 🇬🇧 English
 
@@ -139,12 +133,6 @@ This software is developed **for educational and personal research purposes only
 - The developer is **not responsible** for any Steam account suspensions, permanent bans, or other consequences resulting from the use of this software.
 - Use at **your own risk**.
 - This software is not affiliated with or endorsed by Valve Corporation.
-
-### Support / Donate
-
-If you find this project useful:
-
-☕ [Ko-fi](https://ko-fi.com/) <!-- Replace with your Ko-fi link -->
 
 ---
 
